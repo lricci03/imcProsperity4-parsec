@@ -1,2 +1,3 @@
 prices_round_5.csv
-trades_round_5.csv
+trades_round_5.csv__pycache__/
+.DS_Store
