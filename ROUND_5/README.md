@@ -1,5 +1,7 @@
 # Round 5 of Prosperity Challenge 4 - Team Parsec (#44 worldwide, #1 Switzerland)
 
+This repository contains the trading strategies developed by Team Parsec (Lisa Ricci and Tommaso Goldhirsch) for IMC Prosperity 4, Round 5. We finished 44th worldwide and 1st in Switzerland. The approach is built around two strategy families: exploiting short-term mean reversion in the spreads of correlated asset groups, and trading price reversals in individual assets using a two-regime strategy combining z-score entry with aggressive execution on volatility bursts.
+
 Round 5 entails 50 assets, with a limit of 10 each. The assets are grouped by categories, and a hint on the website suggests that some products may share common patterns.
 
 We begin with a statistical analysis of all assets using:
@@ -43,7 +45,7 @@ We identified strong relationships within:
 
 ## SNACKPACKS
 
-There are two negatively correlated snackpack pairs:
+We identified two asset pairs whose spreads exhibit mean-reverting behaviour:
 - VANILLA + CHOCOLATE
 - RASPBERRY + STRAWBERRY
 
@@ -121,7 +123,7 @@ We focus on the following assets:
 - SNACKPACK_CHOCOLATE 
   Hurst: 0.465, AR1: -0.031
 
-## Additional Observations
+## Further Opportunities (not implemented)
 
 With more time we would also have explored:
 
